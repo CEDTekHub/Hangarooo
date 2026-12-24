@@ -1,0 +1,183 @@
+{
+ "name": "English vocabulary",
+ "subject": "English",
+ "grade": "Grades 3-6",
+ "entries": [
+  {
+   "answer": "brave",
+   "difficulty": "easy",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Showing courage",
+   "clue": "Ready to face danger or do something scary",
+   "clueZh": "準備好面對危險或做可怕的事",
+   "definitionZh": "展現勇氣的"
+  },
+  {
+   "answer": "whisper",
+   "difficulty": "easy",
+   "category": "Verbs",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "To talk using breath instead of a full voice",
+   "clue": "To speak very, very softly",
+   "clueZh": "非常非常小聲地說話",
+   "definitionZh": "用氣音而不是用正常的聲音說話"
+  },
+  {
+   "answer": "ancient",
+   "difficulty": "medium",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Belonging to a time long ago",
+   "clue": "Very, very old",
+   "clueZh": "非常非常古老的",
+   "definitionZh": "屬於很久以前的"
+  },
+  {
+   "answer": "journey",
+   "difficulty": "medium",
+   "category": "Nouns",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "An act of traveling",
+   "clue": "A long trip from one place to another",
+   "clueZh": "從一個地方到另一個地方的長途行程",
+   "definitionZh": "旅行的過程"
+  },
+  {
+   "answer": "curious",
+   "difficulty": "medium",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Wanting to know or learn",
+   "clue": "Eager to find out more",
+   "clueZh": "很想知道更多",
+   "definitionZh": "想要了解或學習的"
+  },
+  {
+   "answer": "enormous",
+   "difficulty": "medium",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Extremely large",
+   "clue": "Much bigger than big",
+   "clueZh": "比「大」還要大得多",
+   "definitionZh": "極為巨大的"
+  },
+  {
+   "answer": "imagine",
+   "difficulty": "easy",
+   "category": "Verbs",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "To think of something that is not in front of you",
+   "clue": "To make a picture in your mind",
+   "clueZh": "在腦海中畫出一個畫面",
+   "definitionZh": "想著不在眼前的事物"
+  },
+  {
+   "answer": "fragile",
+   "difficulty": "medium",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Easily damaged",
+   "clue": "Handle with care, or it may break",
+   "clueZh": "小心拿，不然可能會破",
+   "definitionZh": "容易損壞的"
+  },
+  {
+   "answer": "generous",
+   "difficulty": "medium",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Giving more than is expected",
+   "clue": "Happy to share with others",
+   "clueZh": "很樂意和別人分享",
+   "definitionZh": "給得比預期還多的"
+  },
+  {
+   "answer": "reluctant",
+   "difficulty": "hard",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Slow or unwilling to act",
+   "clue": "Not really wanting to do it",
+   "clueZh": "不太想做這件事",
+   "definitionZh": "行動緩慢或不願意的"
+  },
+  {
+   "answer": "neighbor",
+   "difficulty": "medium",
+   "category": "Nouns",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "A person who lives near you",
+   "clue": "Someone who lives next door",
+   "clueZh": "住在隔壁的人",
+   "definitionZh": "住在你家附近的人"
+  },
+  {
+   "answer": "celebrate",
+   "difficulty": "medium",
+   "category": "Verbs",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "To do something special for a happy event",
+   "clue": "What we do on birthdays and holidays",
+   "clueZh": "我們在生日和節日時會做的事",
+   "definitionZh": "為了開心的事做特別的活動"
+  },
+  {
+   "answer": "persuade",
+   "difficulty": "hard",
+   "category": "Verbs",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "To cause someone to agree by giving reasons",
+   "clue": "To talk someone into it",
+   "clueZh": "用說話讓別人答應",
+   "definitionZh": "說出理由，使別人同意"
+  },
+  {
+   "answer": "gigantic",
+   "difficulty": "medium",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Extremely big",
+   "clue": "As large as a giant",
+   "clueZh": "像巨人一樣大",
+   "definitionZh": "非常非常大的"
+  },
+  {
+   "answer": "mysterious",
+   "difficulty": "hard",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Full of mystery",
+   "clue": "Strange and hard to explain",
+   "clueZh": "奇怪又難以解釋的",
+   "definitionZh": "充滿謎團的"
+  },
+  {
+   "answer": "grateful",
+   "difficulty": "medium",
+   "category": "Adjectives",
+   "subject": "English",
+   "grade": "Grades 3-6",
+   "definition": "Feeling thankful",
+   "clue": "How you feel when you want to say thank you",
+   "clueZh": "想說謝謝時的心情",
+   "definitionZh": "心裡充滿謝意的"
+  }
+ ]
+}

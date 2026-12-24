@@ -1,0 +1,183 @@
+{
+ "name": "Fruits and vegetables",
+ "subject": "Health",
+ "grade": "Grades 1-3",
+ "entries": [
+  {
+   "answer": "banana",
+   "difficulty": "easy",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A long tropical fruit",
+   "clue": "Yellow, curved, and easy to peel",
+   "clueZh": "黃色、彎彎的，很容易剝皮",
+   "definitionZh": "長條形的熱帶水果"
+  },
+  {
+   "answer": "carrot",
+   "difficulty": "easy",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A root vegetable",
+   "clue": "An orange root that rabbits enjoy in stories",
+   "clueZh": "故事裡的兔子很愛吃的橘色根",
+   "definitionZh": "一種根莖類蔬菜"
+  },
+  {
+   "answer": "mango",
+   "difficulty": "easy",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A juicy fruit with golden flesh",
+   "clue": "A sweet tropical fruit with one large flat seed",
+   "clueZh": "有一顆又大又扁的種子、甜甜的熱帶水果",
+   "definitionZh": "果肉金黃、汁多的水果"
+  },
+  {
+   "answer": "broccoli",
+   "difficulty": "medium",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A green vegetable with flowering heads",
+   "clue": "It looks like a tiny green tree",
+   "clueZh": "它看起來像一棵小小的綠樹",
+   "definitionZh": "有花球的綠色蔬菜"
+  },
+  {
+   "answer": "pineapple",
+   "difficulty": "medium",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A tropical fruit with rough skin",
+   "clue": "It wears a spiky crown",
+   "clueZh": "它戴著一頂刺刺的皇冠",
+   "definitionZh": "外皮粗糙的熱帶水果"
+  },
+  {
+   "answer": "watermelon",
+   "difficulty": "medium",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A very large summer fruit",
+   "clue": "Green outside, red inside, and full of juice",
+   "clueZh": "外面綠、裡面紅，而且汁很多",
+   "definitionZh": "夏天的大型水果"
+  },
+  {
+   "answer": "eggplant",
+   "difficulty": "medium",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A vegetable also called aubergine",
+   "clue": "A shiny purple vegetable",
+   "clueZh": "亮亮的紫色蔬菜",
+   "definitionZh": "英文也叫 aubergine 的蔬菜"
+  },
+  {
+   "answer": "strawberry",
+   "difficulty": "medium",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A small, sweet red fruit",
+   "clue": "A red fruit with its seeds on the outside",
+   "clueZh": "種子長在外面的紅色水果",
+   "definitionZh": "又小又甜的紅色水果"
+  },
+  {
+   "answer": "cucumber",
+   "difficulty": "medium",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A long green vegetable with watery flesh",
+   "clue": "Cool, green, and sliced into salads",
+   "clueZh": "清涼、綠色，常切片放進沙拉",
+   "definitionZh": "果肉多水的長條形綠色蔬菜"
+  },
+  {
+   "answer": "papaya",
+   "difficulty": "easy",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A soft tropical fruit",
+   "clue": "Orange inside with many small black seeds",
+   "clueZh": "裡面是橘色的，有許多黑色小種子",
+   "definitionZh": "柔軟的熱帶水果"
+  },
+  {
+   "answer": "cauliflower",
+   "difficulty": "hard",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A vegetable related to cabbage",
+   "clue": "Its head is white and bumpy",
+   "clueZh": "它的頭白白的、凹凸不平",
+   "definitionZh": "和高麗菜同一家族的蔬菜"
+  },
+  {
+   "answer": "pomegranate",
+   "difficulty": "hard",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A round fruit filled with juicy seeds",
+   "clue": "Open it to find hundreds of ruby-red seeds",
+   "clueZh": "打開它，會看到幾百顆紅寶石般的種子",
+   "definitionZh": "裡面裝滿多汁種子的圓形水果"
+  },
+  {
+   "answer": "sweet potato",
+   "difficulty": "medium",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A starchy root vegetable",
+   "clue": "An orange root that can be baked or fried",
+   "clueZh": "可以烤也可以炸的橘色根",
+   "definitionZh": "含有很多澱粉的根莖類蔬菜"
+  },
+  {
+   "answer": "bell pepper",
+   "difficulty": "medium",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A crunchy, hollow vegetable",
+   "clue": "It can be red, yellow, or green, and it is not spicy",
+   "clueZh": "它有紅色、黃色或綠色，而且不辣",
+   "definitionZh": "清脆、中間是空的蔬菜"
+  },
+  {
+   "answer": "coconut",
+   "difficulty": "easy",
+   "category": "Fruits",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "The large seed of a palm tree",
+   "clue": "Crack its hard shell for water and white flesh",
+   "clueZh": "敲開它的硬殼，裡面有水和白色果肉",
+   "definitionZh": "棕櫚樹的大型種子"
+  },
+  {
+   "answer": "spinach",
+   "difficulty": "medium",
+   "category": "Vegetables",
+   "subject": "Health",
+   "grade": "Grades 1-3",
+   "definition": "A leafy green vegetable",
+   "clue": "Dark green leaves full of iron",
+   "clueZh": "富含鐵質的深綠色葉子",
+   "definitionZh": "綠色的葉菜類蔬菜"
+  }
+ ]
+}

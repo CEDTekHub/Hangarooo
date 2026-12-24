@@ -1,0 +1,183 @@
+{
+ "name": "Geography",
+ "subject": "Social studies",
+ "grade": "Grades 3-6",
+ "entries": [
+  {
+   "answer": "island",
+   "difficulty": "easy",
+   "category": "Landforms",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "A piece of land surrounded by water",
+   "clue": "Land with water on every side",
+   "clueZh": "四面都是水的陸地",
+   "definitionZh": "被水包圍的一塊土地"
+  },
+  {
+   "answer": "desert",
+   "difficulty": "easy",
+   "category": "Landforms",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "A region that receives little rainfall",
+   "clue": "A dry place with very little rain",
+   "clueZh": "很少下雨的乾燥地方",
+   "definitionZh": "降雨量很少的地區"
+  },
+  {
+   "answer": "peninsula",
+   "difficulty": "hard",
+   "category": "Landforms",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "Land almost surrounded by water",
+   "clue": "Land with water on three sides",
+   "clueZh": "三面都是水的陸地",
+   "definitionZh": "幾乎被水包圍的陸地"
+  },
+  {
+   "answer": "continent",
+   "difficulty": "medium",
+   "category": "World",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "One of Earth's main landmasses",
+   "clue": "There are seven of these large lands",
+   "clueZh": "地球上有七塊這樣的大陸地",
+   "definitionZh": "地球上的主要陸塊之一"
+  },
+  {
+   "answer": "equator",
+   "difficulty": "medium",
+   "category": "World",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "The line at zero degrees latitude",
+   "clue": "The imaginary line around the middle of Earth",
+   "clueZh": "環繞地球正中間的假想線",
+   "definitionZh": "緯度零度的那條線"
+  },
+  {
+   "answer": "compass",
+   "difficulty": "easy",
+   "category": "Tools",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "A tool that shows direction",
+   "clue": "Its needle points north",
+   "clueZh": "它的指針指向北方",
+   "definitionZh": "顯示方向的工具"
+  },
+  {
+   "answer": "Pacific Ocean",
+   "difficulty": "medium",
+   "category": "Oceans",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "The ocean between Asia and the Americas",
+   "clue": "The largest and deepest body of water on Earth",
+   "clueZh": "地球上最大、最深的水域",
+   "definitionZh": "亞洲和美洲之間的大海"
+  },
+  {
+   "answer": "Mount Everest",
+   "difficulty": "medium",
+   "category": "Landforms",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "A peak in the Himalayas on the border of Nepal and China",
+   "clue": "The highest peak above sea level",
+   "clueZh": "海平面以上最高的山峰",
+   "definitionZh": "位於尼泊爾和中國邊界的喜馬拉雅山峰"
+  },
+  {
+   "answer": "waterfall",
+   "difficulty": "easy",
+   "category": "Landforms",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "Water falling from a height",
+   "clue": "A river dropping over a cliff",
+   "clueZh": "從懸崖上落下的河水",
+   "definitionZh": "從高處落下的水"
+  },
+  {
+   "answer": "Sahara",
+   "difficulty": "medium",
+   "category": "Deserts",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "The largest hot desert in the world",
+   "clue": "A huge hot region across North Africa",
+   "clueZh": "橫跨北非的巨大炎熱地區",
+   "definitionZh": "世界上最大的炎熱乾燥地帶"
+  },
+  {
+   "answer": "capital city",
+   "difficulty": "medium",
+   "category": "Places",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "The place that is a country's seat of government",
+   "clue": "Where a country's government usually meets",
+   "clueZh": "一個國家的政府通常開會的地方",
+   "definitionZh": "國家政府的所在地"
+  },
+  {
+   "answer": "rainforest",
+   "difficulty": "medium",
+   "category": "Biomes",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "A dense woodland with heavy rainfall",
+   "clue": "Warm, wet, and crowded with tall trees",
+   "clueZh": "溫暖、潮溼，長滿高大的樹木",
+   "definitionZh": "降雨量很多的茂密樹林"
+  },
+  {
+   "answer": "Antarctica",
+   "difficulty": "hard",
+   "category": "Continents",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "The icy landmass around the South Pole",
+   "clue": "The coldest and southernmost land",
+   "clueZh": "最寒冷、最南端的陸地",
+   "definitionZh": "環繞南極點的冰雪陸塊"
+  },
+  {
+   "answer": "archipelago",
+   "difficulty": "hard",
+   "category": "Landforms",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "A group of islands",
+   "clue": "The Philippines and Indonesia are examples",
+   "clueZh": "菲律賓和印尼就是例子",
+   "definitionZh": "聚在一起的許多島嶼"
+  },
+  {
+   "answer": "hemisphere",
+   "difficulty": "hard",
+   "category": "World",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "One half of Earth",
+   "clue": "Half of the globe",
+   "clueZh": "地球的一半",
+   "definitionZh": "半個地球"
+  },
+  {
+   "answer": "valley",
+   "difficulty": "easy",
+   "category": "Landforms",
+   "subject": "Social studies",
+   "grade": "Grades 3-6",
+   "definition": "A low area between higher ground",
+   "clue": "Low land between hills or mountains",
+   "clueZh": "山丘或高山之間的低地",
+   "definitionZh": "兩旁較高、中間較低的地方"
+  }
+ ]
+}

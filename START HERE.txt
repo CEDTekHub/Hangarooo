@@ -1,0 +1,22 @@
+HANGAROO: HOW TO UPLOAD TO GITHUB
+
+GitHub takes up to 100 files at a time in the browser, so the game is in 3 parts.
+The files work with any repository name. Upload all 3 parts to the SAME repository.
+
+1. Make a new repository under CEDTekHub. Choose Public. Do not add a README.
+2. On its page, press "uploading an existing file".
+   (Later: Add file > Upload files.)
+3. Open the folder "Part 1". Select everything INSIDE it (Command + A).
+   Drag it onto the GitHub page. Do not drag the "Part 1" folder itself.
+4. Wait until all files are listed, then press "Commit changes".
+5. Do the same with "Part 2", then "Part 3".
+6. Check the repository's front page. It must show index.html, teacher.html,
+   and the folders assets, css, data and js. There must be no folder called "Part 1".
+
+TURN ON THE GAME PAGE
+7. Settings > Pages > Source: Deploy from a branch.
+   Branch: main, folder: / (root). Press Save.
+8. Wait a few minutes, then open:
+   https://cedtekhub.github.io/YOUR-REPOSITORY-NAME/
+
+Copyright 2026 CedTEKHub. All rights reserved.

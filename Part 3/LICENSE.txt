@@ -1,0 +1,10 @@
+Hangaroo Multiplayer Classroom Arena
+Copyright (c) 2026 CedTEKHub. All rights reserved.
+
+You may play Hangaroo on its own website, use it with your class and share the link.
+
+Without written permission from CedTEKHub you may not copy, change, sell, publish or host this game,
+install or distribute it as an app, or reuse its characters, artwork, sounds or code.
+
+Fonts, libraries and other work by third parties keep their own licenses, listed on the game's
+Copyright page and in the files next to them.

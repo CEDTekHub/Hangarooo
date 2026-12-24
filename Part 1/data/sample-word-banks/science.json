@@ -1,0 +1,183 @@
+{
+ "name": "Science",
+ "subject": "Science",
+ "grade": "Grades 4-7",
+ "entries": [
+  {
+   "answer": "gravity",
+   "difficulty": "medium",
+   "category": "Physics",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "The force that attracts objects toward each other",
+   "clue": "It pulls everything toward the ground",
+   "clueZh": "它把所有東西拉向地面",
+   "definitionZh": "讓物體互相吸引的力"
+  },
+  {
+   "answer": "magnet",
+   "difficulty": "easy",
+   "category": "Physics",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "An object that produces a magnetic field",
+   "clue": "It attracts iron and has two poles",
+   "clueZh": "它會吸鐵，而且有兩極",
+   "definitionZh": "會產生磁場的物體"
+  },
+  {
+   "answer": "volcano",
+   "difficulty": "medium",
+   "category": "Earth science",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "An opening in Earth's crust where lava escapes",
+   "clue": "A mountain that can erupt",
+   "clueZh": "會噴發的山",
+   "definitionZh": "地殼上讓熔岩流出的開口"
+  },
+  {
+   "answer": "oxygen",
+   "difficulty": "medium",
+   "category": "Chemistry",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "A gas that makes up about a fifth of the air",
+   "clue": "The gas we need to breathe",
+   "clueZh": "我們呼吸需要的氣體",
+   "definitionZh": "大約占空氣五分之一的氣體"
+  },
+  {
+   "answer": "photosynthesis",
+   "difficulty": "hard",
+   "category": "Biology",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "The process plants use to turn light, water and carbon dioxide into sugar",
+   "clue": "How green plants make food from sunlight",
+   "clueZh": "綠色植物利用陽光製造食物的方法",
+   "definitionZh": "植物把光、水和二氧化碳變成糖的過程"
+  },
+  {
+   "answer": "skeleton",
+   "difficulty": "medium",
+   "category": "Human body",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "The framework of bones in a body",
+   "clue": "All the bones that hold you up",
+   "clueZh": "支撐你身體的所有骨頭",
+   "definitionZh": "身體裡由骨頭組成的架構"
+  },
+  {
+   "answer": "evaporation",
+   "difficulty": "hard",
+   "category": "Earth science",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "The change of a liquid into a gas",
+   "clue": "A puddle disappearing on a sunny day",
+   "clueZh": "晴天時，水坑慢慢不見了",
+   "definitionZh": "液體變成氣體的變化"
+  },
+  {
+   "answer": "ecosystem",
+   "difficulty": "medium",
+   "category": "Biology",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "A community of living things and its environment",
+   "clue": "Living things and their surroundings working together",
+   "clueZh": "生物和周圍環境一起運作",
+   "definitionZh": "一群生物和牠們的環境"
+  },
+  {
+   "answer": "telescope",
+   "difficulty": "medium",
+   "category": "Tools",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "An instrument for viewing distant objects",
+   "clue": "It makes faraway stars look closer",
+   "clueZh": "它讓遙遠的星星看起來更近",
+   "definitionZh": "用來觀看遠方物體的儀器"
+  },
+  {
+   "answer": "habitat",
+   "difficulty": "medium",
+   "category": "Biology",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "The place where a living thing naturally lives",
+   "clue": "The natural home of an animal or plant",
+   "clueZh": "動物或植物天然的家",
+   "definitionZh": "生物自然生活的地方"
+  },
+  {
+   "answer": "solar system",
+   "difficulty": "medium",
+   "category": "Space",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "The Sun with its planets, moons and smaller bodies",
+   "clue": "The Sun and everything that travels around it",
+   "clueZh": "太陽和所有繞著它運行的天體",
+   "definitionZh": "太陽和它的行星、衛星以及較小的天體"
+  },
+  {
+   "answer": "electricity",
+   "difficulty": "hard",
+   "category": "Physics",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "A form of energy carried by charged particles",
+   "clue": "It flows through wires to light a lamp",
+   "clueZh": "它流過電線，點亮電燈",
+   "definitionZh": "帶電粒子所攜帶的能量"
+  },
+  {
+   "answer": "fossil",
+   "difficulty": "easy",
+   "category": "Earth science",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "Remains of ancient life in rock",
+   "clue": "The preserved trace of something that lived long ago",
+   "clueZh": "很久以前的生物留下來的痕跡",
+   "definitionZh": "岩石中的古代生物遺跡"
+  },
+  {
+   "answer": "friction",
+   "difficulty": "medium",
+   "category": "Physics",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "A force between surfaces that resists motion",
+   "clue": "It slows a sliding box and warms your rubbed hands",
+   "clueZh": "它讓滑動的箱子慢下來，也讓搓手變暖",
+   "definitionZh": "兩個表面之間阻礙移動的力"
+  },
+  {
+   "answer": "food chain",
+   "difficulty": "easy",
+   "category": "Biology",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "The order in which living things eat one another",
+   "clue": "Grass, then grasshopper, then frog, then snake",
+   "clueZh": "草、蚱蜢、青蛙，然後是蛇",
+   "definitionZh": "生物之間誰吃誰的順序"
+  },
+  {
+   "answer": "microscope",
+   "difficulty": "medium",
+   "category": "Tools",
+   "subject": "Science",
+   "grade": "Grades 4-7",
+   "definition": "An instrument for viewing very small objects",
+   "clue": "It makes tiny things look large",
+   "clueZh": "它讓微小的東西看起來很大",
+   "definitionZh": "用來觀看極小物體的儀器"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "name": "Grade 3: prefixes and suffixes",
+ "subject": "English",
+ "grade": "Grade 3",
+ "entries": [
+  {
+   "answer": "unhappy",
+   "difficulty": "easy",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Feeling sad, not glad.",
+   "clueZh": "覺得難過，不開心。",
+   "parts": "un+happy"
+  },
+  {
+   "answer": "helpful",
+   "difficulty": "easy",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Always ready to give a hand.",
+   "clueZh": "總是願意伸出援手。",
+   "parts": "help+ful"
+  },
+  {
+   "answer": "teacher",
+   "difficulty": "easy",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "A person who helps you learn at school.",
+   "clueZh": "在學校幫助你學習的人。",
+   "parts": "teach+er"
+  },
+  {
+   "answer": "redo",
+   "difficulty": "easy",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "To try something again from the start.",
+   "clueZh": "從頭再做一次。",
+   "parts": "re+do"
+  },
+  {
+   "answer": "farmer",
+   "difficulty": "easy",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "A person who grows crops and raises animals.",
+   "clueZh": "種植農作物和飼養動物的人。",
+   "parts": "farm+er",
+   "image": "data:image/webp;base64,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"
+  },
+  {
+   "answer": "quickly",
+   "difficulty": "easy",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "In a fast way.",
+   "clueZh": "用很快的方式。",
+   "parts": "quick+ly"
+  },
+  {
+   "answer": "careless",
+   "difficulty": "easy",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Making mistakes by not paying attention.",
+   "clueZh": "因為不專心而犯錯。",
+   "parts": "care+less"
+  },
+  {
+   "answer": "preview",
+   "difficulty": "easy",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "A short look at something before it comes out.",
+   "clueZh": "在推出之前先看一小段。",
+   "parts": "pre+view"
+  },
+  {
+   "answer": "kindness",
+   "difficulty": "medium",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Being gentle and good to others.",
+   "clueZh": "對別人溫柔又友善。",
+   "parts": "kind+ness"
+  },
+  {
+   "answer": "rewrite",
+   "difficulty": "medium",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "To put your story on paper a second time.",
+   "clueZh": "把你的故事第二次寫在紙上。",
+   "parts": "re+write",
+   "image": "data:image/webp;base64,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"
+  },
+  {
+   "answer": "disagree",
+   "difficulty": "medium",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "To have a different opinion.",
+   "clueZh": "有不同的意見。",
+   "parts": "dis+agree"
+  },
+  {
+   "answer": "colorful",
+   "difficulty": "medium",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Full of red, blue, yellow and more.",
+   "clueZh": "充滿紅、藍、黃等各種顏色。",
+   "parts": "color+ful",
+   "image": "data:image/webp;base64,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"
+  },
+  {
+   "answer": "earthquake",
+   "difficulty": "medium",
+   "category": "Compound words",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "When the ground shakes hard.",
+   "clueZh": "地面劇烈搖動。",
+   "parts": "earth+quake"
+  },
+  {
+   "answer": "Not",
+   "difficulty": "easy",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "What does un mean in the word unlock or unfair?",
+   "clueZh": "「unlock」或「unfair」裡的「un」是什麼意思？",
+   "choices": [
+    "Not",
+    "Again",
+    "Before",
+    "Full of"
+   ],
+   "image": "data:image/webp;base64,UklGRmAGAABXRUJQVlA4WAoAAAAgAAAA2wAA2wAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggcgQAAFAnAJ0BKtwA3AA+VSqSRiOioiEmtXjwcAqJZW7hceEIGV/gNgZ5f+Kv5VdHBuR3v5TM/fTp+o+3L6HegDzAP0w6QHmA/Yb9YPeA/Gb3Gf571AP6B/gOsr9AD9ivTH9lb9tv159pnVVboai5wL6XwY0mrQ42EDIQE/HQGrifkeWqfrCZiLWV5Ca3wn3SuHZR6xf/L2sD4yeeX/N4auJ+QKt5JUwKDGCmtNJMTgA1lPxzrJ29TDpZijmO++COTP+58LmfP5jJ2ueyffccSLJledn42vvpTDm06rikDHcc1gPxt9SRG47O/9xGNoVnqrzakA1Oc0ypRxnE/v27LId/TxqQDU5zTfQlhm641IBqc5pkQCnihn3J2u3GpANSryRBfSCfjcu8xsgc3Khj7UNczQ7N6ututNbqtxdDIQE/HQGridAAAP7/ewAAhuj/w4jZMNo1pIw/6TrqCRpSUI63gWiWvManInyJU0YlvFRU6ACG52uKw+IpMv+3VlhCP8YFFJEK2VzMO7SThOeZ5U9HPLkmBhDdjZbgADkyN7MMBdyFNLbN1RanY7vlTl1mkmhfb40pIUb3rdfDTXADb5Ob9IhA0hIuTS+f7TtXx7kpeK3Xx4XAycWrNbKO0N1W1kpUFrt/k5/qGYgH9LivNj52xcTdW4CJt0hrFwzRzSuMBEm7UdppBRzMcXjcU+63PzYIgnvALQV3aQwRf6CwRBSjrEAGofsq9qmL74+43QVNuAHsa9ilV/a7L8R4wRC/dNJuRXdgtaPLnuiP92r40M6d3fmf4ARStvl0LQvT1vW26E7FLYRx1YFLZMcjTcqTHEv0XnYfcSu3FPNBpLdfDOCnF/4ryyOXrkv2j8wJyQLTK9o7HMVfDO8zhQGP5YnAgdN51prxHTXGq2tggXJMP7lYz/26zrv/6t4pwNjEbIr13wyVvvZ8FRAz41tdfFL3J4UDOwel4phzXxMmeqN1rduHhnyRrw2ap3vtc4+zL4Gf/7AL1RL4z8Yc9ppNV/rC7lz1I+1aEIHE0bID8WcCBcB/Ge36m6k/bHS3HJZDzinF29AnWPjxedUzaFxH+oV4agJzSZCeY7wDlRZ0iqOXb85lD/PBEoZADaf8J97dOSmHz7gLm7909kXOaC8aMlAitmrkn5Fg0rfMwCfw3qHe9Gbr6TJcgC5FrbxwaEPFCJkL848iT3M8cVcjVxEr9ahVbzIsBYXCdjGHYsPHgMgdlpaq3GcC8KMalzRcveQfOl5M0AV0JVUgRtK3GnF42CCO0d0XEqJLDQEW6nSLJ0OlHNelIlHqMBN98IVO548RK7VnykTB73xSdIEk+m5SdUeAHlcLOleDb4AajkyUOMoNwkF7PgXrDkwFHJqQfYc3LJu2zaCJcW9yzHBRiF+P75vtc08OvjSHnAMjGUgfVwDlN+lympG/SUELUIRTSzTF5BieOJax2iPVxxU7dnWw+Fyn2UYMepQaGzwjl9Ev7ouzSn9LnDkPMK2Iz6282PX3ux+WaAAAAAA="
+  },
+  {
+   "answer": "Again",
+   "difficulty": "easy",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "What does re mean in the word replay?",
+   "clueZh": "「replay」裡的「re」是什麼意思？",
+   "choices": [
+    "Again",
+    "Not",
+    "Under",
+    "After"
+   ]
+  },
+  {
+   "answer": "Full of hope",
+   "difficulty": "easy",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "What does hopeful mean?",
+   "clueZh": "「hopeful」是什麼意思？",
+   "choices": [
+    "Full of hope",
+    "Without hope",
+    "Hope again",
+    "Not hoping"
+   ]
+  },
+  {
+   "answer": "Fearless",
+   "difficulty": "medium",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Which word means without fear?",
+   "clueZh": "哪一個字的意思是「沒有恐懼」？",
+   "choices": [
+    "Fearless",
+    "Fearful",
+    "Refear",
+    "Fearly"
+   ]
+  },
+  {
+   "answer": "Dis",
+   "difficulty": "medium",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Which prefix goes with like to mean the opposite?",
+   "clueZh": "哪一個字首加在「like」前面，會變成相反的意思？",
+   "choices": [
+    "Dis",
+    "Re",
+    "Pre",
+    "Ful"
+   ]
+  },
+  {
+   "answer": "Three",
+   "difficulty": "medium",
+   "category": "Syllables",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "How many syllables are in the word banana?",
+   "clueZh": "「banana」這個字有幾個音節？",
+   "choices": [
+    "Three",
+    "Two",
+    "Four",
+    "Five"
+   ],
+   "image": "data:image/webp;base64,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"
+  },
+  {
+   "answer": "Happiness",
+   "difficulty": "medium",
+   "category": "Suffixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "How do you spell happy plus ness?",
+   "clueZh": "「happy」加「ness」要怎麼拼？",
+   "choices": [
+    "Happiness",
+    "Happyness",
+    "Happness",
+    "Happines"
+   ]
+  },
+  {
+   "answer": "Rebuild",
+   "difficulty": "hard",
+   "category": "Prefixes",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Which word means to build again?",
+   "clueZh": "哪一個字的意思是「再建一次」？",
+   "choices": [
+    "Rebuild",
+    "Prebuild",
+    "Unbuild",
+    "Builder"
+   ],
+   "image": "data:image/webp;base64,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"
+  },
+  {
+   "answer": "Act",
+   "difficulty": "hard",
+   "category": "Word roots",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "What is the base word of reaction?",
+   "clueZh": "「reaction」的字根是哪個字？",
+   "choices": [
+    "Act",
+    "React",
+    "Ion",
+    "Reac"
+   ]
+  },
+  {
+   "answer": "Running",
+   "difficulty": "hard",
+   "category": "Word endings",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "How do you spell run plus ing?",
+   "clueZh": "「run」加「ing」要怎麼拼？",
+   "choices": [
+    "Running",
+    "Runing",
+    "Runeing",
+    "Runnin"
+   ],
+   "image": "data:image/webp;base64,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"
+  },
+  {
+   "answer": "Ancient",
+   "difficulty": "hard",
+   "category": "Synonyms",
+   "subject": "English",
+   "grade": "Grade 3",
+   "clue": "Which word means very old?",
+   "clueZh": "哪一個字的意思是非常古老？",
+   "choices": [
+    "Ancient",
+    "Modern",
+    "Gentle",
+    "Early"
+   ],
+   "image": "data:image/webp;base64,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"
+  }
+ ]
+}

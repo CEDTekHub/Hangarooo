@@ -1,0 +1,183 @@
+{
+ "name": "Food and drinks",
+ "subject": "Health",
+ "grade": "Grades 1-4",
+ "entries": [
+  {
+   "answer": "bread",
+   "difficulty": "easy",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A food made from dough",
+   "clue": "Baked from flour and used for sandwiches",
+   "clueZh": "用麵粉烤成，可以做三明治",
+   "definitionZh": "用麵團做成的食物"
+  },
+  {
+   "answer": "pancake",
+   "difficulty": "easy",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A thin cake cooked in a pan",
+   "clue": "Flat, round, and often served with syrup",
+   "clueZh": "扁扁圓圓的，常常淋上糖漿",
+   "definitionZh": "在平底鍋裡煎的薄餅"
+  },
+  {
+   "answer": "spaghetti",
+   "difficulty": "medium",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "Pasta shaped like string",
+   "clue": "Long, thin pasta to twirl on a fork",
+   "clueZh": "又長又細、可以用叉子捲起來的麵",
+   "definitionZh": "像細繩一樣的義式麵食"
+  },
+  {
+   "answer": "lemonade",
+   "difficulty": "medium",
+   "category": "Drinks",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A drink of lemon juice, water and sugar",
+   "clue": "A sweet and sour summer drink",
+   "clueZh": "夏天喝的酸酸甜甜的飲料",
+   "definitionZh": "用檸檬汁、水和糖做成的飲料"
+  },
+  {
+   "answer": "chocolate",
+   "difficulty": "medium",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A food made from roasted cacao",
+   "clue": "A sweet treat made from cacao beans",
+   "clueZh": "用可可豆做成的甜點",
+   "definitionZh": "用烘焙過的可可做成的食物"
+  },
+  {
+   "answer": "sandwich",
+   "difficulty": "medium",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A filling between pieces of bread",
+   "clue": "Something tasty between two slices",
+   "clueZh": "夾在兩片麵包中間的美味",
+   "definitionZh": "兩片麵包之間夾著餡料"
+  },
+  {
+   "answer": "fried rice",
+   "difficulty": "medium",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "Cooked grains stirred in a hot pan",
+   "clue": "Grains tossed in a hot pan with egg and vegetables",
+   "clueZh": "米粒和蛋、蔬菜一起在熱鍋裡翻炒",
+   "definitionZh": "把煮熟的米粒放進熱鍋裡拌炒"
+  },
+  {
+   "answer": "hot chocolate",
+   "difficulty": "hard",
+   "category": "Drinks",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A heated drink made with cocoa and milk",
+   "clue": "A warm, sweet cup for a cold day",
+   "clueZh": "寒冷日子裡的一杯溫暖甜飲",
+   "definitionZh": "用可可和牛奶做成的熱飲"
+  },
+  {
+   "answer": "milkshake",
+   "difficulty": "medium",
+   "category": "Drinks",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A cold, frothy drink",
+   "clue": "Ice cream blended until you can sip it",
+   "clueZh": "把冰淇淋打到可以用吸管喝",
+   "definitionZh": "冰涼又有泡沫的飲料"
+  },
+  {
+   "answer": "noodle soup",
+   "difficulty": "medium",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A liquid dish with strips of dough",
+   "clue": "Long strands in a bowl of warm broth",
+   "clueZh": "熱湯裡有長長一條一條的食物",
+   "definitionZh": "加了條狀麵食的湯品"
+  },
+  {
+   "answer": "yogurt",
+   "difficulty": "easy",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A thick food made from fermented milk",
+   "clue": "Creamy, a little sour, and made from milk",
+   "clueZh": "濃濃的、有點酸，用牛奶做成",
+   "definitionZh": "用發酵牛奶做成的濃稠食物"
+  },
+  {
+   "answer": "popcorn",
+   "difficulty": "easy",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "Kernels that burst when heated",
+   "clue": "A snack that jumps when it gets hot",
+   "clueZh": "一加熱就會跳起來的點心",
+   "definitionZh": "加熱時會爆開的穀粒"
+  },
+  {
+   "answer": "orange juice",
+   "difficulty": "medium",
+   "category": "Drinks",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A drink pressed from citrus fruit",
+   "clue": "A breakfast drink squeezed from citrus",
+   "clueZh": "用柑橘類水果榨出的早餐飲料",
+   "definitionZh": "從柑橘類水果壓榨出來的飲品"
+  },
+  {
+   "answer": "omelet",
+   "difficulty": "easy",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A dish of eggs cooked flat",
+   "clue": "Beaten eggs folded in a pan",
+   "clueZh": "把打散的蛋在鍋裡煎好再對摺",
+   "definitionZh": "把蛋煎成扁平狀的料理"
+  },
+  {
+   "answer": "coconut water",
+   "difficulty": "hard",
+   "category": "Drinks",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "The liquid inside a young palm fruit",
+   "clue": "A clear drink from inside a tropical shell",
+   "clueZh": "來自熱帶硬殼果實裡的清澈飲料",
+   "definitionZh": "棕櫚嫩果裡的液體"
+  },
+  {
+   "answer": "ice cream",
+   "difficulty": "easy",
+   "category": "Food",
+   "subject": "Health",
+   "grade": "Grades 1-4",
+   "definition": "A sweet frozen dairy food",
+   "clue": "A frozen treat in a cone or cup",
+   "clueZh": "裝在甜筒或杯子裡的冰凍點心",
+   "definitionZh": "又甜又冰的乳製食品"
+  }
+ ]
+}

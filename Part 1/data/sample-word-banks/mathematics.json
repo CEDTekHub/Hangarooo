@@ -1,0 +1,183 @@
+{
+ "name": "Mathematics terminology",
+ "subject": "Mathematics",
+ "grade": "Grades 3-7",
+ "entries": [
+  {
+   "answer": "triangle",
+   "difficulty": "easy",
+   "category": "Geometry",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "A polygon with three angles",
+   "clue": "A shape with three sides",
+   "clueZh": "有三個邊的形狀",
+   "definitionZh": "有三個角的多邊形"
+  },
+  {
+   "answer": "fraction",
+   "difficulty": "medium",
+   "category": "Numbers",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "A number that names part of a whole",
+   "clue": "One half or three quarters, for example",
+   "clueZh": "例如二分之一或四分之三",
+   "definitionZh": "表示整體其中一部分的數"
+  },
+  {
+   "answer": "multiply",
+   "difficulty": "medium",
+   "category": "Operations",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "To find the total of equal groups",
+   "clue": "To add equal groups quickly",
+   "clueZh": "快速地把相同的數量加起來",
+   "definitionZh": "求出幾個相同數量的總和"
+  },
+  {
+   "answer": "perimeter",
+   "difficulty": "medium",
+   "category": "Measurement",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "The total length of a shape's boundary",
+   "clue": "The distance all the way around a shape",
+   "clueZh": "繞著形狀走一圈的距離",
+   "definitionZh": "形狀邊界的總長度"
+  },
+  {
+   "answer": "denominator",
+   "difficulty": "hard",
+   "category": "Numbers",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "The part of a fraction below the line",
+   "clue": "The bottom number that tells how many equal parts",
+   "clueZh": "下面的數字，表示平均分成幾份",
+   "definitionZh": "橫線下方的那個數"
+  },
+  {
+   "answer": "rectangle",
+   "difficulty": "medium",
+   "category": "Geometry",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "A four-sided shape with four right angles",
+   "clue": "Four right angles, with opposite sides equal",
+   "clueZh": "有四個直角，而且對邊等長",
+   "definitionZh": "有四個直角的四邊形"
+  },
+  {
+   "answer": "even number",
+   "difficulty": "medium",
+   "category": "Numbers",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "A whole number that divides by two exactly",
+   "clue": "It can be split into two equal whole groups",
+   "clueZh": "可以平均分成兩組相同的整數",
+   "definitionZh": "能被二整除的整數"
+  },
+  {
+   "answer": "symmetry",
+   "difficulty": "medium",
+   "category": "Geometry",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "Balance between matching halves",
+   "clue": "When one half matches the other like a mirror",
+   "clueZh": "一半和另一半像照鏡子一樣相同",
+   "definitionZh": "兩邊互相呼應的平衡"
+  },
+  {
+   "answer": "equation",
+   "difficulty": "medium",
+   "category": "Algebra",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "A statement that two amounts are equal",
+   "clue": "A number sentence with an equals sign",
+   "clueZh": "含有等號的數學句子",
+   "definitionZh": "說明兩個數量相等的式子"
+  },
+  {
+   "answer": "diameter",
+   "difficulty": "medium",
+   "category": "Geometry",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "Twice the radius",
+   "clue": "A straight line across a circle through its center",
+   "clueZh": "穿過圓心、橫越圓形的直線",
+   "definitionZh": "半徑的兩倍"
+  },
+  {
+   "answer": "percentage",
+   "difficulty": "hard",
+   "category": "Numbers",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "A rate for each hundred",
+   "clue": "An amount out of one hundred",
+   "clueZh": "以一百為總數時所占的量",
+   "definitionZh": "每一百份中有多少的比率"
+  },
+  {
+   "answer": "place value",
+   "difficulty": "medium",
+   "category": "Numbers",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "The worth of a digit in its position",
+   "clue": "What a digit is worth because of where it stands",
+   "clueZh": "數字因為所在的位置而有的大小",
+   "definitionZh": "數字在它的位置上所代表的值"
+  },
+  {
+   "answer": "right angle",
+   "difficulty": "medium",
+   "category": "Geometry",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "A corner of exactly ninety degrees",
+   "clue": "The corner of a square, at ninety degrees",
+   "clueZh": "正方形的角，也就是九十度",
+   "definitionZh": "剛好九十度的角"
+  },
+  {
+   "answer": "sum",
+   "difficulty": "easy",
+   "category": "Operations",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "The result of addition",
+   "clue": "The answer when you add",
+   "clueZh": "做加法得到的答案",
+   "definitionZh": "相加的結果"
+  },
+  {
+   "answer": "quotient",
+   "difficulty": "hard",
+   "category": "Operations",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "The result of division",
+   "clue": "The answer when you divide",
+   "clueZh": "做除法得到的答案",
+   "definitionZh": "相除的結果"
+  },
+  {
+   "answer": "parallel",
+   "difficulty": "medium",
+   "category": "Geometry",
+   "subject": "Mathematics",
+   "grade": "Grades 3-7",
+   "definition": "Always the same distance apart",
+   "clue": "Like train tracks, these lines never meet",
+   "clueZh": "像火車鐵軌一樣，這些線永遠不會相交",
+   "definitionZh": "彼此的距離永遠相同"
+  }
+ ]
+}

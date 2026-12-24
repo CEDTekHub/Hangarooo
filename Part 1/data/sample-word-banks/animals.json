@@ -1,0 +1,183 @@
+{
+ "name": "Animals",
+ "subject": "Science",
+ "grade": "Grades 1-4",
+ "entries": [
+  {
+   "answer": "tiger",
+   "difficulty": "easy",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "The largest wild cat",
+   "clue": "A big orange cat with black stripes",
+   "clueZh": "身上有黑色條紋的橘色大貓",
+   "definitionZh": "體型最大的野生貓科動物"
+  },
+  {
+   "answer": "giraffe",
+   "difficulty": "easy",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "The tallest land animal",
+   "clue": "It eats leaves from the tops of trees",
+   "clueZh": "牠會吃樹頂上的葉子",
+   "definitionZh": "陸地上最高的動物"
+  },
+  {
+   "answer": "penguin",
+   "difficulty": "easy",
+   "category": "Birds",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A black and white seabird of the southern half of the world",
+   "clue": "A bird that swims but cannot fly",
+   "clueZh": "會游泳但不會飛的鳥",
+   "definitionZh": "生活在南半球、黑白相間的海鳥"
+  },
+  {
+   "answer": "dolphin",
+   "difficulty": "easy",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A small toothed whale",
+   "clue": "A clever swimmer that breathes air and clicks",
+   "clueZh": "聰明的游泳高手，用肺呼吸，還會發出喀答聲",
+   "definitionZh": "一種小型的齒鯨"
+  },
+  {
+   "answer": "elephant",
+   "difficulty": "easy",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "The largest land animal",
+   "clue": "It has a trunk and large ears",
+   "clueZh": "牠有長長的鼻子和大大的耳朵",
+   "definitionZh": "陸地上最大的動物"
+  },
+  {
+   "answer": "butterfly",
+   "difficulty": "medium",
+   "category": "Insects",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "An insect with four colorful wings",
+   "clue": "It was once a caterpillar",
+   "clueZh": "牠以前是一隻毛毛蟲",
+   "definitionZh": "有四片彩色翅膀的昆蟲"
+  },
+  {
+   "answer": "crocodile",
+   "difficulty": "medium",
+   "category": "Reptiles",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A large reptile with thick, scaly skin",
+   "clue": "A long river reptile with a powerful bite",
+   "clueZh": "住在河裡、身體很長、咬合力很強的爬蟲類",
+   "definitionZh": "皮膚又厚又有鱗片的大型爬蟲類"
+  },
+  {
+   "answer": "chameleon",
+   "difficulty": "hard",
+   "category": "Reptiles",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A lizard whose eyes move separately",
+   "clue": "A lizard famous for changing color",
+   "clueZh": "以會改變顏色聞名的蜥蜴",
+   "definitionZh": "兩隻眼睛可以分開轉動的蜥蜴"
+  },
+  {
+   "answer": "octopus",
+   "difficulty": "easy",
+   "category": "Sea animals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A soft sea animal with three hearts",
+   "clue": "It has eight arms and no bones",
+   "clueZh": "牠有八隻腕足，沒有骨頭",
+   "definitionZh": "有三顆心臟的軟體海洋動物"
+  },
+  {
+   "answer": "squirrel",
+   "difficulty": "medium",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A small rodent that climbs trees",
+   "clue": "It hides nuts and has a bushy tail",
+   "clueZh": "牠會藏堅果，還有毛茸茸的尾巴",
+   "definitionZh": "會爬樹的小型齧齒動物"
+  },
+  {
+   "answer": "hummingbird",
+   "difficulty": "hard",
+   "category": "Birds",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A tiny bird that drinks nectar",
+   "clue": "It can hover and even fly backward",
+   "clueZh": "牠能停在空中，甚至可以倒著飛",
+   "definitionZh": "會吸花蜜的小小鳥"
+  },
+  {
+   "answer": "rhinoceros",
+   "difficulty": "hard",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A large plant-eater with thick skin",
+   "clue": "A heavy animal with a horn on its nose",
+   "clueZh": "鼻子上長著角、身體很重的動物",
+   "definitionZh": "皮膚很厚的大型草食動物"
+  },
+  {
+   "answer": "sea turtle",
+   "difficulty": "easy",
+   "category": "Reptiles",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A reptile with a shell and flippers",
+   "clue": "It swims in the ocean and lays eggs on beaches",
+   "clueZh": "牠在海裡游泳，到沙灘上產卵",
+   "definitionZh": "有硬殼和鰭狀肢的爬蟲類"
+  },
+  {
+   "answer": "polar bear",
+   "difficulty": "easy",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "The largest kind of bear",
+   "clue": "A white hunter of the Arctic ice",
+   "clueZh": "北極冰原上的白色獵人",
+   "definitionZh": "熊類中體型最大的一種"
+  },
+  {
+   "answer": "platypus",
+   "difficulty": "hard",
+   "category": "Mammals",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "An egg-laying mammal of Australia",
+   "clue": "A mammal with a bill that lays eggs",
+   "clueZh": "有扁嘴巴、會下蛋的哺乳動物",
+   "definitionZh": "澳洲的一種卵生哺乳動物"
+  },
+  {
+   "answer": "firefly",
+   "difficulty": "medium",
+   "category": "Insects",
+   "subject": "Science",
+   "grade": "Grades 1-4",
+   "definition": "A beetle that makes its own light",
+   "clue": "It glows on summer nights",
+   "clueZh": "牠在夏天的夜晚閃閃發亮",
+   "definitionZh": "會自己發光的甲蟲"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "name": "General knowledge",
+ "subject": "General",
+ "grade": "Grades 3-6",
+ "entries": [
+  {
+   "answer": "rainbow",
+   "difficulty": "easy",
+   "category": "Nature",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "An arc of colors made by sunlight in water drops",
+   "clue": "Seven colors after the rain",
+   "clueZh": "雨後出現的七種顏色",
+   "definitionZh": "陽光照在水滴上形成的彩色弧線"
+  },
+  {
+   "answer": "Olympic Games",
+   "difficulty": "hard",
+   "category": "Sports",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "An international sports event",
+   "clue": "Athletes from many countries meet every four years",
+   "clueZh": "各國運動員每四年聚在一起",
+   "definitionZh": "一項國際體育盛會"
+  },
+  {
+   "answer": "library",
+   "difficulty": "easy",
+   "category": "Places",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A place where books are kept for people to use",
+   "clue": "Borrow stories here and speak quietly",
+   "clueZh": "在這裡借故事書，說話要小聲",
+   "definitionZh": "收藏書籍、讓大家使用的地方"
+  },
+  {
+   "answer": "astronaut",
+   "difficulty": "medium",
+   "category": "Jobs",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "Someone trained to work beyond Earth's atmosphere",
+   "clue": "A person who travels in space",
+   "clueZh": "在太空中旅行的人",
+   "definitionZh": "受過訓練、在地球大氣層外工作的人"
+  },
+  {
+   "answer": "pyramid",
+   "difficulty": "medium",
+   "category": "History",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A structure with triangular sides meeting at a point",
+   "clue": "A huge stone tomb of ancient Egypt",
+   "clueZh": "古埃及的巨大石造陵墓",
+   "definitionZh": "三角形的側面在頂端相接的建築"
+  },
+  {
+   "answer": "bicycle",
+   "difficulty": "medium",
+   "category": "Transport",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A vehicle moved by pedaling",
+   "clue": "Two wheels, two pedals, and no engine",
+   "clueZh": "兩個輪子、兩個踏板，沒有引擎",
+   "definitionZh": "用腳踩踏前進的交通工具"
+  },
+  {
+   "answer": "orchestra",
+   "difficulty": "hard",
+   "category": "Music",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A large group that plays instruments together",
+   "clue": "Many musicians led by a conductor",
+   "clueZh": "由一位指揮帶領的許多音樂家",
+   "definitionZh": "一起演奏樂器的大型團體"
+  },
+  {
+   "answer": "newspaper",
+   "difficulty": "medium",
+   "category": "Media",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "Printed pages of current events",
+   "clue": "It is printed with the day's events",
+   "clueZh": "上面印著當天發生的事",
+   "definitionZh": "刊登最新消息的印刷紙張"
+  },
+  {
+   "answer": "lighthouse",
+   "difficulty": "medium",
+   "category": "Places",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A tower with a bright lamp by the sea",
+   "clue": "It guides ships safely at night",
+   "clueZh": "它在夜晚引導船隻平安航行",
+   "definitionZh": "海邊裝有明亮大燈的高塔"
+  },
+  {
+   "answer": "firefighter",
+   "difficulty": "medium",
+   "category": "Jobs",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "Someone trained to rescue people from burning buildings",
+   "clue": "A person who puts out dangerous flames",
+   "clueZh": "撲滅危險火焰的人",
+   "definitionZh": "受過訓練、從燃燒的建築物中救人的人"
+  },
+  {
+   "answer": "chess",
+   "difficulty": "easy",
+   "category": "Games",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A board game for two players",
+   "clue": "Protect your king on a board of 64 squares",
+   "clueZh": "在 64 格的棋盤上保護你的國王",
+   "definitionZh": "兩個人玩的棋盤遊戲"
+  },
+  {
+   "answer": "treasure map",
+   "difficulty": "medium",
+   "category": "Adventure",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A drawing that leads to hidden riches",
+   "clue": "X marks the spot",
+   "clueZh": "X 就是標記的地方",
+   "definitionZh": "指引你找到隱藏財寶的圖"
+  },
+  {
+   "answer": "traffic light",
+   "difficulty": "medium",
+   "category": "Transport",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A signal that controls road vehicles",
+   "clue": "Red, yellow, and green at a crossing",
+   "clueZh": "路口的紅、黃、綠",
+   "definitionZh": "指揮道路車輛的信號"
+  },
+  {
+   "answer": "birthday",
+   "difficulty": "easy",
+   "category": "Celebrations",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "The yearly date on which someone was born",
+   "clue": "It comes once a year, often with cake",
+   "clueZh": "一年一次，常常會有蛋糕",
+   "definitionZh": "每年紀念一個人出生的日子"
+  },
+  {
+   "answer": "passport",
+   "difficulty": "medium",
+   "category": "Travel",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "An official booklet for international travel",
+   "clue": "You show it when entering another country",
+   "clueZh": "進入另一個國家時要出示它",
+   "definitionZh": "國際旅行用的官方小冊子"
+  },
+  {
+   "answer": "submarine",
+   "difficulty": "medium",
+   "category": "Transport",
+   "subject": "General",
+   "grade": "Grades 3-6",
+   "definition": "A vessel that can operate below the surface",
+   "clue": "A ship that travels under the sea",
+   "clueZh": "在海面下航行的船",
+   "definitionZh": "能在水面下行駛的船艦"
+  }
+ ]
+}

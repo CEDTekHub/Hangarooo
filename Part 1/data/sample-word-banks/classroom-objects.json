@@ -1,0 +1,183 @@
+{
+ "name": "Classroom objects",
+ "subject": "English",
+ "grade": "Grades 1-3",
+ "entries": [
+  {
+   "answer": "pencil",
+   "difficulty": "easy",
+   "category": "Writing",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A tool for writing with graphite",
+   "clue": "You sharpen it when it gets dull",
+   "clueZh": "寫鈍了就要把它削尖",
+   "definitionZh": "用石墨來書寫的工具"
+  },
+  {
+   "answer": "eraser",
+   "difficulty": "easy",
+   "category": "Writing",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A tool that rubs out marks",
+   "clue": "It makes pencil mistakes disappear",
+   "clueZh": "它能讓鉛筆寫錯的地方消失",
+   "definitionZh": "把字跡擦掉的工具"
+  },
+  {
+   "answer": "notebook",
+   "difficulty": "easy",
+   "category": "Paper",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A book for writing in",
+   "clue": "Many blank pages held together",
+   "clueZh": "許多空白頁裝訂在一起",
+   "definitionZh": "用來寫字的本子"
+  },
+  {
+   "answer": "scissors",
+   "difficulty": "medium",
+   "category": "Tools",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A tool for cutting paper",
+   "clue": "Two blades that open and close",
+   "clueZh": "兩片會開合的刀刃",
+   "definitionZh": "用來剪紙的工具"
+  },
+  {
+   "answer": "whiteboard",
+   "difficulty": "medium",
+   "category": "Room",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A smooth surface for dry markers",
+   "clue": "The teacher writes on it with markers",
+   "clueZh": "老師用麥克筆在上面寫字",
+   "definitionZh": "可以用乾擦筆書寫的光滑板面"
+  },
+  {
+   "answer": "backpack",
+   "difficulty": "easy",
+   "category": "Bags",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A bag worn on the shoulders",
+   "clue": "You carry your things to school in it",
+   "clueZh": "你用它裝東西去上學",
+   "definitionZh": "背在肩膀上的包包"
+  },
+  {
+   "answer": "bookshelf",
+   "difficulty": "medium",
+   "category": "Room",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "Furniture for storing books",
+   "clue": "It holds stories in neat rows",
+   "clueZh": "它把故事書排得整整齊齊",
+   "definitionZh": "用來放書的家具"
+  },
+  {
+   "answer": "sharpener",
+   "difficulty": "medium",
+   "category": "Tools",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A tool with a small blade for pencils",
+   "clue": "It gives your pencil a fine point",
+   "clueZh": "它能讓你的鉛筆變尖",
+   "definitionZh": "裝有小刀片、給鉛筆用的工具"
+  },
+  {
+   "answer": "globe",
+   "difficulty": "easy",
+   "category": "Room",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A ball-shaped map of the world",
+   "clue": "A round model of Earth",
+   "clueZh": "地球的圓形模型",
+   "definitionZh": "球形的世界地圖"
+  },
+  {
+   "answer": "calculator",
+   "difficulty": "medium",
+   "category": "Tools",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A machine that does arithmetic",
+   "clue": "It adds and multiplies when you press buttons",
+   "clueZh": "按下按鍵，它就會做加法和乘法",
+   "definitionZh": "會做算術的機器"
+  },
+  {
+   "answer": "glue stick",
+   "difficulty": "medium",
+   "category": "Tools",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A solid adhesive in a tube",
+   "clue": "Twist it up to make paper hold together",
+   "clueZh": "把它轉出來，就能把紙黏在一起",
+   "definitionZh": "裝在管子裡的固體黏著劑"
+  },
+  {
+   "answer": "ruler",
+   "difficulty": "easy",
+   "category": "Tools",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A tool for measuring length",
+   "clue": "It is straight and marked in centimeters",
+   "clueZh": "它是直的，上面標著公分",
+   "definitionZh": "用來量長度的工具"
+  },
+  {
+   "answer": "crayon",
+   "difficulty": "easy",
+   "category": "Art",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A wax stick for drawing",
+   "clue": "A stick of colored wax",
+   "clueZh": "一枝有顏色的蠟",
+   "definitionZh": "用來畫畫的蠟條"
+  },
+  {
+   "answer": "dictionary",
+   "difficulty": "hard",
+   "category": "Books",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A book of words and their meanings",
+   "clue": "Look here to find what a word means",
+   "clueZh": "想知道字詞的意思，就查這裡",
+   "definitionZh": "收錄字詞和解釋的書"
+  },
+  {
+   "answer": "paper clip",
+   "difficulty": "medium",
+   "category": "Tools",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A small wire fastener",
+   "clue": "A bent wire that holds sheets together",
+   "clueZh": "把紙張夾在一起的彎曲鐵絲",
+   "definitionZh": "用鐵絲做的小夾子"
+  },
+  {
+   "answer": "desk",
+   "difficulty": "easy",
+   "category": "Room",
+   "subject": "English",
+   "grade": "Grades 1-3",
+   "definition": "A table used for study",
+   "clue": "You sit at it to do your work",
+   "clueZh": "你坐在它前面寫作業",
+   "definitionZh": "讀書時使用的桌面家具"
+  }
+ ]
+}

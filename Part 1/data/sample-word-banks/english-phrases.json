@@ -1,0 +1,183 @@
+{
+ "name": "English phrases and expressions",
+ "subject": "English",
+ "grade": "Grades 4-7",
+ "entries": [
+  {
+   "answer": "piece of cake",
+   "difficulty": "medium",
+   "category": "Idioms",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "A task that needs little effort",
+   "clue": "Something very easy to do",
+   "clueZh": "非常容易做到的事",
+   "definitionZh": "不用花什麼力氣的工作"
+  },
+  {
+   "answer": "break a leg",
+   "difficulty": "medium",
+   "category": "Idioms",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "A wish for a good performance",
+   "clue": "Good luck, said to a performer",
+   "clueZh": "對表演者說的「祝你好運」",
+   "definitionZh": "祝福別人演出成功"
+  },
+  {
+   "answer": "once in a blue moon",
+   "difficulty": "hard",
+   "category": "Idioms",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "Very rarely",
+   "clue": "Almost never",
+   "clueZh": "幾乎從不",
+   "definitionZh": "非常罕見"
+  },
+  {
+   "answer": "better late than never",
+   "difficulty": "hard",
+   "category": "Sayings",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "Doing something after the deadline beats not doing it",
+   "clue": "It is good that it happened, even after a delay",
+   "clueZh": "雖然晚了一點，但事情發生了還是好的",
+   "definitionZh": "過了期限才做，也比完全不做好"
+  },
+  {
+   "answer": "good morning",
+   "difficulty": "easy",
+   "category": "Greetings",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "A polite hello for early in the day",
+   "clue": "Said before noon",
+   "clueZh": "中午以前說的話",
+   "definitionZh": "一天剛開始時有禮貌的問候"
+  },
+  {
+   "answer": "you're welcome",
+   "difficulty": "medium",
+   "category": "Polite words",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "A polite reply to thanks",
+   "clue": "The answer to thank you",
+   "clueZh": "別人說謝謝時的回答",
+   "definitionZh": "對感謝的禮貌回應"
+  },
+  {
+   "answer": "hit the books",
+   "difficulty": "medium",
+   "category": "Idioms",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "To begin studying seriously",
+   "clue": "To study hard",
+   "clueZh": "用功讀書",
+   "definitionZh": "開始認真學習"
+  },
+  {
+   "answer": "under the weather",
+   "difficulty": "hard",
+   "category": "Idioms",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "Not feeling well",
+   "clue": "Feeling a little sick",
+   "clueZh": "覺得有點不舒服",
+   "definitionZh": "身體不太好"
+  },
+  {
+   "answer": "practice makes perfect",
+   "difficulty": "hard",
+   "category": "Sayings",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "Repeating a skill makes you better at it",
+   "clue": "Keep trying and you will improve",
+   "clueZh": "不斷嘗試，你就會進步",
+   "definitionZh": "重複練習一項技能，會讓你越來越厲害"
+  },
+  {
+   "answer": "on cloud nine",
+   "difficulty": "medium",
+   "category": "Idioms",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "In a state of great joy",
+   "clue": "Extremely happy",
+   "clueZh": "高興極了",
+   "definitionZh": "處在非常喜悅的狀態"
+  },
+  {
+   "answer": "many hands make light work",
+   "difficulty": "hard",
+   "category": "Sayings",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "Sharing a task makes it easier",
+   "clue": "A big job is easy when everyone helps",
+   "clueZh": "大家一起幫忙，大工作也變得輕鬆",
+   "definitionZh": "分工合作會讓事情更容易"
+  },
+  {
+   "answer": "excuse me",
+   "difficulty": "easy",
+   "category": "Polite words",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "A polite way to get attention",
+   "clue": "Said to get past someone politely",
+   "clueZh": "想禮貌地從別人身邊走過時說的話",
+   "definitionZh": "引起別人注意的禮貌說法"
+  },
+  {
+   "answer": "the early bird catches the worm",
+   "difficulty": "hard",
+   "category": "Sayings",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "Acting promptly brings success",
+   "clue": "Start first and you will do best",
+   "clueZh": "先開始的人會做得最好",
+   "definitionZh": "及早行動會帶來成功"
+  },
+  {
+   "answer": "see you later",
+   "difficulty": "easy",
+   "category": "Greetings",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "An informal goodbye",
+   "clue": "A friendly way to say goodbye",
+   "clueZh": "用友善的方式說再見",
+   "definitionZh": "比較輕鬆的道別"
+  },
+  {
+   "answer": "well-known",
+   "difficulty": "medium",
+   "category": "Describing words",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "Recognized by many people",
+   "clue": "Famous",
+   "clueZh": "有名的",
+   "definitionZh": "很多人都認得的"
+  },
+  {
+   "answer": "let's go",
+   "difficulty": "easy",
+   "category": "Everyday phrases",
+   "subject": "English",
+   "grade": "Grades 4-7",
+   "definition": "An invitation to start or leave together",
+   "clue": "Said when it is time to leave",
+   "clueZh": "該離開的時候說的話",
+   "definitionZh": "邀請大家一起開始或出發"
+  }
+ ]
+}
