@@ -13,7 +13,7 @@ function notice(title, text, out) {
   document.body.append(d); for (const n of document.body.children) if (n !== d) n.inert = true;
 }
 export function guard() {
-  if (!home) { notice('This copy needs permission', 'Hangaroo may only run on its own website. Please contact CedTEKHub to use it anywhere else.', `https://${SITE.homes[0]}/Hangaroo/`); return false; }
+  if (!home) { notice('This copy needs permission', 'Hangaroo may only run on its own website. Please contact CedTEKHub to use it anywhere else.', `https://${SITE.homes[0]}/Hangarooo/`); return false; }
   if (!SITE.allowInstall && asApp()) { notice('Play Hangaroo in the browser', 'Using Hangaroo as an app needs permission from CedTEKHub. It plays the same in the browser.', location.href); return false; }
   return true;
 }
